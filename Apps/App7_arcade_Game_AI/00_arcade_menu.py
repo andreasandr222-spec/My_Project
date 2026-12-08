@@ -1,3 +1,4 @@
+
 # -*- coding: utf-8 -*-
 # Χρειάζεται: Python 3 και pygame   ->   pip install pygame
 # Πλήκτρα παντού: F11 πλήρης οθόνη/παράθυρο · M ήχος on/off · Esc πίσω/έξοδος
