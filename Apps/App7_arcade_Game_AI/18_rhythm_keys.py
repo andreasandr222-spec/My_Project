@@ -334,7 +334,8 @@ class Rhythm(App):
         for i, f in enumerate(NOTES_FREQ):
             self.sfx.make(f"n{i}", f, 0.25, "tri", 0.3)
         self.sfx.make("beat", 70, 0.1, "sine", 0.4)
-        self.song = 0
+        self.new_best = False
+        self.start(0)   # αρχικοποιεί time, flashes, notes κ.λπ. ώστε το draw() να δουλεύει και στο μενού
 
     def start(self, i):
         self.song = i
