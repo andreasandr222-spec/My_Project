@@ -1,0 +1,15 @@
+# αρχεία του build (python build_exe.py)
+build/
+dist/
+__pycache__/
+# αρχεία του παίκτη (πρόοδος, ρυθμίσεις, δικές του πίστες)
+save.json
+save.json.tmp
+save.json.broken
+settings.json
+controller.json
+my_maps/
+save_admin.json
+save_admin.json.tmp
+admin.json
+admin.json.tmp
